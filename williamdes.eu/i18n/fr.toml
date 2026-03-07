@@ -106,10 +106,6 @@ Une version alternative d'une librarie pour envoyer des notifications "push".<br
 [facts]
 header = "Faits"
 header-description = "Des faits."
-email = "Email"
-email-description = "J'ai créé mon email en 2010 chez Laposte.net."
-minecraft = "Minecraft"
-minecraft-description = "J'ai créé mon compte en 2012."
 first-domain-name = "Premier nom de domaine"
 first-domain-name-description = "J'ai enregistré wdes.fr en 2014."
 first-company-name = "Première entreprise"

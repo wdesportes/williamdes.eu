@@ -18,7 +18,6 @@ serve:
 fix-perms:
 	find ./ -type d -exec chmod 0777 {} \;
 	find ./ -type f -exec chmod 0666 {} \;
-	chmod +x ./williamdes.eu/static/export-gpg.sh
 
 date:
 	date +'%Y-%m-%dT%H:%M:%SZ' --utc

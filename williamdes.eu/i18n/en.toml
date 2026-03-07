@@ -106,10 +106,6 @@ A fork of a lib to send push-notifications.<br>The author did not respond onto, 
 [facts]
 header = "Facts"
 header-description = "Some facts."
-email = "Email"
-email-description = "I created my first email in 2010 at Laposte.net."
-minecraft = "Minecraft"
-minecraft-description = "I created my account in 2012."
 first-domain-name = "First domain name"
 first-domain-name-description = "I created wdes.fr in 2014."
 first-company-name = "First company"

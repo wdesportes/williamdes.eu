@@ -77,7 +77,7 @@ lts = "Long term support"
 header = "About"
 contents = """
 Welcome to my website !<br>
-I am an autodidact developer, I love to maintain and improve code.<br>
+I am an experienced developer, I love to maintain and improve code.<br>
 I hope you will enjoy my website and find interesting things.<br>
 """
 

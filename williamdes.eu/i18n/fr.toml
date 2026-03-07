@@ -78,7 +78,7 @@ lts = "Support Long Terme"
 header = "À-propos"
 contents = """
 Bienvenue sur mon site !<br>
-Je suis un développeur autodidacte, j'aime maintenir et améliorer du code.<br>
+Je suis un développeur expérimenté, j'aime maintenir et améliorer du code.<br>
 J'espère que vous apprécierez mon site web et y trouverez des choses intéressantes.<br>
 """
 

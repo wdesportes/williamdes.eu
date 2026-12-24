@@ -66,6 +66,7 @@ sig!         90A0EF1B8251A889 2026-12-24  [self-signature]
 sub   nistp521/D9C99CC46E89A1F2 2026-12-24 [S] [expires: 2033-01-01]
       Keygrip = 577A3EEEB7F4E962A6F99D2C2F16F7AF28164B6C
 sig!         90A0EF1B8251A889 2026-12-24  [self-signature]
+sig!         90A0EF1B8251A889 2026-12-24  [self-signature]
 sub   nistp521/86783B09CDC0870A 2026-12-24 [A] [expires: 2033-01-01]
       Keygrip = 1256C894F4C28F755BAC65BFB643A9773CDA4E69
 sig!         90A0EF1B8251A889 2026-12-24  [self-signature]

@@ -8,7 +8,7 @@ KEY_ID="C4D91FDFCEF6B4A3C653FD7890A0EF1B8251A889"
 ME=$(realpath $(dirname $0))
 ORIG_GNUPGHOME="${GNUPGHOME:-$HOME/.gnupg}"
 
-CMD_GPG_EXPORT="gpg --with-fingerprint --with-keygrip --keyid-format long --armor --export --export-options export-local-sigs ${KEY_ID}"
+CMD_GPG_EXPORT="gpg --with-fingerprint --with-keygrip --keyid-format long --armor --export --export-options export-local-sigs,export-clean ${KEY_ID}"
 
 LC_ALL=C.UTF-8 $CMD_GPG_EXPORT > $ME/public-key.asc
 
